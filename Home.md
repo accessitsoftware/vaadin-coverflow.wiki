@@ -12,6 +12,6 @@ Phase 1:
 * request upstream to pull these changes. DONE.
 
 Phase 2:
-* make navigation feature available the way it is required for AccessIt Software
+* make navigation feature available the way it is required for AccessIt Software. DONE.
 * investigate which of these changes could be of public interest for another pull request
 
